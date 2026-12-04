@@ -224,6 +224,8 @@ namespace umbriel {
     WindowClearRegion,
     WorkspaceArrange,
     SpawnFloating,
+    WindowConsumeOrExpelUp,
+    WindowConsumeOrExpelDown,
     Count,
   };
 
